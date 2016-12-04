@@ -1,1 +1,1 @@
-Welcome to the arduino wiki!
+The idea of this simple project is to control high voltage (eg using it for controlling home appliances) with TIP120 transistor (which is capable of doing so)  with attiny85 arduino compatible chip.
